@@ -1,0 +1,14 @@
+{
+  "chain_head": "a2440e503b36d1033502bb38efcc9b69225ecd57a6c248a7e3f7b43a961f0f29",
+  "day": "2026-12-25",
+  "first_record_id": null,
+  "hash_algorithm": "SHA-256",
+  "last_record_id": null,
+  "merkle_root": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "prev_anchor_sha256": "cbc7ed5fc556da5d95ae23711dcecc2074ddfb7ed378b3e686b6316c30a459db",
+  "record_count": 0,
+  "record_hashes": [],
+  "timezone": "Europe/Madrid",
+  "type": "alumabe-pickup-ledger-anchor",
+  "version": 1
+}
